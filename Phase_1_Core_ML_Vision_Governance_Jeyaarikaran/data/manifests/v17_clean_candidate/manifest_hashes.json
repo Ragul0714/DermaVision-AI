@@ -1,0 +1,32 @@
+{
+  "dataset_version": "v17.0.3-clean-candidate",
+  "generated_at_utc": "2026-12-02T10:39:39Z",
+  "files": {
+    "unified_train.csv": {
+      "size_bytes": 2806319,
+      "sha256": "eacfdcdef7a27a268032de38ea7f6ad6118a8b16d3385eac516185f75431c509"
+    },
+    "unified_val.csv": {
+      "size_bytes": 633930,
+      "sha256": "d84c9eb66683ee0e9546cf0203c982147a015a1c2ebe975368461e369d79410e"
+    },
+    "unified_test.csv": {
+      "size_bytes": 642609,
+      "sha256": "8a7539e0460ea835ce424ea468867bdc563496d39154bfd44a66e794e95b81ab"
+    },
+    "unified_split_manifest.csv": {
+      "size_bytes": 4082676,
+      "sha256": "7d8689826da40b0161a5775562c178bdeef03be8f63c18bcd467ab00c1c57ff8"
+    },
+    "quarantined_records.csv": {
+      "size_bytes": 151977,
+      "sha256": "182e2089495de3b5db0062013242bd06169aad5b9e4f18cd70b1e27a674a8db7"
+    }
+  },
+  "baseline_v16_manifest_sha256": {
+    "unified_train.csv": "445ba95e2c481c0571d89b5d69deb513aa519a201bcf931dc90ca3f8d65832dc",
+    "unified_val.csv": "c11499ffafc063ab602eeb07bc09b412325f5cd83c3808eb55c7fb73a5e645ff",
+    "unified_test.csv": "20d96e28769fc185fe87613aeff2b564b7adb69c95dd8679ce0ee9fb409d79b3",
+    "quarantined_records.csv": "bd011cb048196963c133e103e532ae6d329801f3e9d6a0cfe1a4e54ac637f293"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "dataset_version": "v17.0.3-clean-candidate",
+  "generated_at_utc": "2026-12-02T10:39:39Z",
+  "approval_status": "APPROVED",
+  "approved_for_training": true,
+  "approved_by": "user_cli",
+  "approved_at_utc": "2026-12-08T16:59:53Z",
+  "canonical_v16_modified": false,
+  "source_audit_version": "v17.0.4",
+  "source_algorithm_version": "v17.0.4-multiscale-aperture-ssim-ncc",
+  "baseline_total_records": 24895,
+  "retained_total_records": 24316,
+  "excluded_total_records": 579,
+  "split_counts": {
+    "train": 16990,
+    "val": 3674,
+    "test": 3652
+  },
+  "split_deltas": {
+    "train": -433,
+    "val": -57,
+    "test": -89
+  },
+  "missing_patient_identifiers": 24316,
+  "patient_independence_proven": false,
+  "provenance_disclosure": "All retained HAM10000/ISIC2019 records lack reliable patient_id fields; lesion-grouped splits and duplicate isolation reduce image leakage, but complete patient-level independence cannot be proven.",
+  "historical_benchmark_note": "Original data/manifests/unified_test.csv (3,741 records) remains frozen as the V16 historical benchmark. Evaluation on any cleaned subset drawn from inspected internal splits does NOT constitute an untouched external cohort.",
+  "external_cohort_required": true
+}

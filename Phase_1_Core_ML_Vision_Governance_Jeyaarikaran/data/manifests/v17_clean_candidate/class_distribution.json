@@ -1,0 +1,116 @@
+{
+  "canonical_v16_baseline": {
+    "total_active": 24895,
+    "totals_by_class": {
+      "akiec": 1064,
+      "bcc": 3323,
+      "bkl": 2624,
+      "df": 239,
+      "mel": 4520,
+      "nv": 12872,
+      "vasc": 253
+    },
+    "by_split": {
+      "train": {
+        "total": 17423,
+        "classes": {
+          "akiec": 744,
+          "bcc": 2326,
+          "bkl": 1836,
+          "df": 167,
+          "mel": 3163,
+          "nv": 9010,
+          "vasc": 177
+        }
+      },
+      "val": {
+        "total": 3731,
+        "classes": {
+          "akiec": 159,
+          "bcc": 498,
+          "bkl": 393,
+          "df": 35,
+          "mel": 678,
+          "nv": 1931,
+          "vasc": 37
+        }
+      },
+      "test": {
+        "total": 3741,
+        "classes": {
+          "akiec": 161,
+          "bcc": 499,
+          "bkl": 395,
+          "df": 37,
+          "mel": 679,
+          "nv": 1931,
+          "vasc": 39
+        }
+      }
+    }
+  },
+  "v17_clean_candidate": {
+    "total_active": 24316,
+    "totals_by_class": {
+      "akiec": 855,
+      "bcc": 3265,
+      "bkl": 2592,
+      "df": 238,
+      "mel": 4461,
+      "nv": 12656,
+      "vasc": 249
+    },
+    "by_split": {
+      "train": {
+        "total": 16990,
+        "classes": {
+          "akiec": 662,
+          "bcc": 2273,
+          "bkl": 1804,
+          "df": 166,
+          "mel": 3112,
+          "nv": 8800,
+          "vasc": 173
+        }
+      },
+      "val": {
+        "total": 3674,
+        "classes": {
+          "akiec": 117,
+          "bcc": 494,
+          "bkl": 393,
+          "df": 35,
+          "mel": 673,
+          "nv": 1925,
+          "vasc": 37
+        }
+      },
+      "test": {
+        "total": 3652,
+        "classes": {
+          "akiec": 76,
+          "bcc": 498,
+          "bkl": 395,
+          "df": 37,
+          "mel": 676,
+          "nv": 1931,
+          "vasc": 39
+        }
+      }
+    }
+  },
+  "net_split_deltas": {
+    "train": -433,
+    "val": -57,
+    "test": -89
+  },
+  "net_class_deltas": {
+    "akiec": -209,
+    "bcc": -58,
+    "bkl": -32,
+    "df": -1,
+    "mel": -59,
+    "nv": -216,
+    "vasc": -4
+  }
+}
